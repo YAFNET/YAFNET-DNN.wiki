@@ -46,4 +46,4 @@ Make sure your server / Host has the following Requirements:
 ----
 
 ## Yet Another Forum Community Support
-If you have any questions, Please visit the [url:YAF Community Support forum|http://forum.yetanotherforum.net]
+If you have any questions, Please visit the [YAF Community Support forum](http://forum.yetanotherforum.net)
