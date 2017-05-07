@@ -5,7 +5,7 @@
 * [YAF.NET Features](https://github.com/YAFNET/YAFNET/wiki/YAF.NET-Features)
 
 ## Installation
-*  [Installation/Upgrading]
+*  [Installation/Upgrading](https://github.com/YAFNET/YAFNET-DNN/wiki/Installation-Upgrading)
 
 ## Create Module Package
 * [Build Module Package from Source]
