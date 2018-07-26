@@ -8,4 +8,4 @@
 *  [Installation/Upgrading](https://github.com/YAFNET/YAFNET-DNN/wiki/Installation-Upgrading)
 
 ## Create Module Package
-* [Build Module Package from Source]
+* [Build Module Package from Source](https://github.com/YAFNET/YAFNET-DNN/wiki/Build-Module-Package-from-Source)
