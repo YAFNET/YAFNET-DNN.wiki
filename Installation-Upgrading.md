@@ -4,8 +4,8 @@
 
 Make sure your server / Host has the following Requirements:
 
-* Microsoft .NET Framework **4.5.2** or later
-* Microsoft SQL Server 2005 (Express) or above. 
+* Microsoft .NET Framework **4.8** or later
+* Microsoft SQL Server 2012 (Express) or above. 
 
 ## STEP 2. BACKUP
 1. Backup your existing DNN installation
@@ -20,12 +20,6 @@ Make sure your server / Host has the following Requirements:
 
 1. Install the Module **{"YAF_DNN_xxxx-xxxx.zip"}** in your DNN Application (Host->Extensions->Install Extension Wizard).
 
-## STEP 4. Modify the root web.config of your DNN. This is the most important step.
-1. Replace the **YAF Config Password**  with one you like.
-
-``
-<add key="YAF.ConfigPassword" value="XXXXXX" />
-``
 
 2: If you are using a custom Database Object Qualifier (for example "dnn_ ") then change the **YAF.DatabaseObjectQualifier** to 
 
@@ -41,8 +35,7 @@ Make sure your server / Host has the following Requirements:
 ----
 
 ## STEP 5b. UPGRADE:
-1. Open the file YourWebsite.com/DesktopModules/YetAnotherForumDotNet/install/ on your web site. If you are testing on your local computer, under a directory called YetAnotherForum.Net, the address should be: http://yourwebsite.com/DesktopModules/YetAnotherForumDotNet/install/Default.aspx
-2. The wizard will guide you through the upgrade process.
+1. Upgrade the Module **{"YAF_DNN_xxxx-xxxx.zip"}** in your DNN Application (Host->Extensions->Install Extension Wizard).
 ----
 
 ## Yet Another Forum Community Support
