@@ -4,7 +4,7 @@
 
 Make sure your server / Host has the following Requirements:
 
-* Microsoft .NET Framework **4.8** or later
+* Microsoft .NET Framework **4.8.1** or later
 * Microsoft SQL Server 2012 (Express) or above. 
 
 ## STEP 2. BACKUP
